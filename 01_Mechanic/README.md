@@ -8,12 +8,19 @@
 
 ## CAD 下载
 
-| 文件包 | 内容 |
-| --- | --- |
-| [RP1_SolidWorks_Source.zip](https://github.com/Roboparty/rp1_hardware/releases/latest/download/RP1_SolidWorks_Source.zip) | SolidWorks 装配体与零件源文件 |
-| [RP1_Parasolid_Model.zip](https://github.com/Roboparty/rp1_hardware/releases/latest/download/RP1_Parasolid_Model.zip) | Parasolid 整机模型（.x_t） |
+| 整机自由度 | SolidWorks 源文件 | Parasolid 整机模型 |
+| --- | --- | --- |
+| **24 DOF** | [rp1.3_24dof.zip](https://github.com/Roboparty/RP1_hardware/releases/download/v0.1.1/rp1.3_24dof.zip) | [rp1.3_24dof.x_t](https://github.com/Roboparty/RP1_hardware/releases/download/v0.1.1/rp1.3_24dof.x_t) |
+| **28 DOF** | [RP1_SolidWorks_Source.zip](https://github.com/Roboparty/RP1_hardware/releases/download/v0.1.1/RP1_SolidWorks_Source.zip) | [RP1_Parasolid_Model.zip](https://github.com/Roboparty/RP1_hardware/releases/download/v0.1.1/RP1_Parasolid_Model.zip) |
 
-完整解压源文件包，从 `RP1_SolidWorks_Source/RP1.3.4整机.SLDASM` 打开整机，保留包内文件位置。各文件包包含许可说明，第三方文件保留原有条款。
+**Parasolid**：24 DOF 可直接打开 `.x_t` 文件；28 DOF 需先解压 ZIP，再打开其中的 `.x_t` 文件。
+
+**SolidWorks**：完整解压源文件包，保留目录结构，打开对应的整机装配体：
+
+- **24 DOF**：`RP1.3 24Dof/RP1.3.4 24Dof整机.SLDASM`
+- **28 DOF**：`RP1_SolidWorks_Source/RP1.3.4整机.SLDASM`
+
+许可范围见[许可说明](../LICENSES.md)，第三方文件保留原有许可条款。
 
 ## 制造文件
 

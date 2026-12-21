@@ -17,7 +17,7 @@ Hardware design and manufacturing files for the RoboParty RP1 humanoid robot: me
 | [Wiring harnesses](03_Harness/README.md) | Harness BOM, drawings and assembly requirements |
 | [Robot BOMs](04_BOM/README.md) | Part numbers and quantities for each configuration |
 
-### Robot configurations
+### BOM configurations
 
 | Configuration | BOM |
 | --- | --- |
@@ -26,12 +26,17 @@ Hardware design and manufacturing files for the RoboParty RP1 humanoid robot: me
 
 ## CAD Downloads
 
-| File | Contents |
-| --- | --- |
-| [RP1_SolidWorks_Source.zip](https://github.com/Roboparty/rp1_hardware/releases/latest/download/RP1_SolidWorks_Source.zip) | SolidWorks assembly and part source files |
-| [RP1_Parasolid_Model.zip](https://github.com/Roboparty/rp1_hardware/releases/latest/download/RP1_Parasolid_Model.zip) | Parasolid whole-robot model (.x_t) |
+| Robot configuration | SolidWorks source files | Parasolid model |
+| --- | --- | --- |
+| **24 DOF** | [rp1.3_24dof.zip](https://github.com/Roboparty/RP1_hardware/releases/download/v0.1.1/rp1.3_24dof.zip) | [rp1.3_24dof.x_t](https://github.com/Roboparty/RP1_hardware/releases/download/v0.1.1/rp1.3_24dof.x_t) |
+| **28 DOF** | [RP1_SolidWorks_Source.zip](https://github.com/Roboparty/RP1_hardware/releases/download/v0.1.1/RP1_SolidWorks_Source.zip) | [RP1_Parasolid_Model.zip](https://github.com/Roboparty/RP1_hardware/releases/download/v0.1.1/RP1_Parasolid_Model.zip) |
 
-Extract the source archive and open `RP1_SolidWorks_Source/RP1.3.4整机.SLDASM`. Keep the source files together.
+**Parasolid:** Open the 24 DOF `.x_t` file directly. For 28 DOF, extract the ZIP first, then open the `.x_t` file.
+
+**SolidWorks:** Extract the entire source ZIP, keep the folder structure intact, and open the matching assembly:
+
+- **24 DOF**: `RP1.3 24Dof/RP1.3.4 24Dof整机.SLDASM`
+- **28 DOF**: `RP1_SolidWorks_Source/RP1.3.4整机.SLDASM`
 
 ## Drawing Previews
 
